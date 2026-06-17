@@ -1,0 +1,22 @@
+; Engine configuration file.
+; Open this folder in Godot 4.6+ to run the prototype.
+
+config_version=5
+
+[application]
+
+config/name="The Chori Game"
+run/main_scene="res://scenes/Arena.tscn"
+config/features=PackedStringArray("4.6")
+config/icon=""
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[physics]
+
+2d/default_gravity=0
